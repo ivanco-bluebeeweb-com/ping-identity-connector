@@ -1,6 +1,6 @@
 {
   "manifest_schema_version": 3,
-  "sdk_version": "5.13.0",
+  "sdk_version": "6.21.0",
   "app_id": "ping-identity-connector",
   "version": "0.1.0",
   "name": "Ping Identity",
@@ -63,17 +63,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -148,8 +143,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "connection_id",
           "label",
           "environment_id",
@@ -191,17 +184,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -268,8 +256,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "ok",
           "detail"
         ],
@@ -300,17 +286,12 @@
           "PingConnection": {
             "properties": {
               "id": {
-                "anyOf": [
-                  {
-                    "type": "string"
-                  },
-                  {
-                    "type": "integer"
-                  }
-                ],
-                "title": "Id"
+                "default": "",
+                "title": "Id",
+                "type": "string"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -385,8 +366,6 @@
               }
             },
             "required": [
-              "id",
-              "title",
               "connection_id",
               "label",
               "environment_id",
@@ -399,17 +378,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -475,8 +449,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "connections"
         ],
         "title": "ConnectionList",
@@ -525,17 +497,12 @@
           "PingUser": {
             "properties": {
               "id": {
-                "anyOf": [
-                  {
-                    "type": "string"
-                  },
-                  {
-                    "type": "integer"
-                  }
-                ],
-                "title": "Id"
+                "default": "",
+                "title": "Id",
+                "type": "string"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -622,8 +589,6 @@
               }
             },
             "required": [
-              "id",
-              "title",
               "user_id",
               "username",
               "email",
@@ -639,17 +604,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -715,8 +675,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "users"
         ],
         "title": "UserList",
@@ -759,17 +717,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -856,8 +809,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "user_id",
           "username",
           "email",
@@ -938,17 +889,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -1035,8 +981,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "user_id",
           "username",
           "email",
@@ -1105,17 +1049,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -1202,8 +1141,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "user_id",
           "username",
           "email",
@@ -1254,17 +1191,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -1331,8 +1263,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "ok",
           "detail"
         ],
@@ -1378,17 +1308,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -1455,8 +1380,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "ok",
           "detail"
         ],
@@ -1502,17 +1425,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -1579,8 +1497,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "ok",
           "detail"
         ],
@@ -1626,17 +1542,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -1703,8 +1614,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "ok",
           "detail"
         ],
@@ -1750,17 +1659,12 @@
           "PingMfaDevice": {
             "properties": {
               "id": {
-                "anyOf": [
-                  {
-                    "type": "string"
-                  },
-                  {
-                    "type": "integer"
-                  }
-                ],
-                "title": "Id"
+                "default": "",
+                "title": "Id",
+                "type": "string"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -1823,8 +1727,6 @@
               }
             },
             "required": [
-              "id",
-              "title",
               "status",
               "device_id",
               "device_type",
@@ -1837,17 +1739,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -1913,8 +1810,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "devices"
         ],
         "title": "MfaDeviceList",
@@ -1965,17 +1860,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -2042,8 +1932,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "ok",
           "detail"
         ],
@@ -2081,17 +1969,12 @@
           "PingPopulation": {
             "properties": {
               "id": {
-                "anyOf": [
-                  {
-                    "type": "string"
-                  },
-                  {
-                    "type": "integer"
-                  }
-                ],
-                "title": "Id"
+                "default": "",
+                "title": "Id",
+                "type": "string"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -2154,8 +2037,6 @@
               }
             },
             "required": [
-              "id",
-              "title",
               "description",
               "population_id",
               "name",
@@ -2168,17 +2049,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -2244,8 +2120,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "populations"
         ],
         "title": "PopulationList",
@@ -2288,17 +2162,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -2361,8 +2230,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "description",
           "population_id",
           "name",
@@ -2416,17 +2283,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -2489,8 +2351,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "description",
           "population_id",
           "name",
@@ -2530,17 +2390,12 @@
           "PingGroup": {
             "properties": {
               "id": {
-                "anyOf": [
-                  {
-                    "type": "string"
-                  },
-                  {
-                    "type": "integer"
-                  }
-                ],
-                "title": "Id"
+                "default": "",
+                "title": "Id",
+                "type": "string"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -2599,8 +2454,6 @@
               }
             },
             "required": [
-              "id",
-              "title",
               "description",
               "group_id",
               "name"
@@ -2612,17 +2465,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -2688,8 +2536,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "groups"
         ],
         "title": "GroupList",
@@ -2732,17 +2578,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -2801,8 +2642,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "description",
           "group_id",
           "name"
@@ -2855,17 +2694,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -2924,8 +2758,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "description",
           "group_id",
           "name"
@@ -2978,17 +2810,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -3055,8 +2882,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "ok",
           "detail"
         ],
@@ -3108,17 +2933,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -3185,8 +3005,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "ok",
           "detail"
         ],
@@ -3224,17 +3042,12 @@
           "PingApplication": {
             "properties": {
               "id": {
-                "anyOf": [
-                  {
-                    "type": "string"
-                  },
-                  {
-                    "type": "integer"
-                  }
-                ],
-                "title": "Id"
+                "default": "",
+                "title": "Id",
+                "type": "string"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -3309,8 +3122,6 @@
               }
             },
             "required": [
-              "id",
-              "title",
               "application_id",
               "name",
               "protocol",
@@ -3323,17 +3134,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -3399,8 +3205,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "applications"
         ],
         "title": "ApplicationList",
@@ -3443,17 +3247,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -3528,8 +3327,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "application_id",
           "name",
           "protocol",
@@ -3577,17 +3374,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -3654,8 +3446,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "ok",
           "detail"
         ],
@@ -3701,17 +3491,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -3778,8 +3563,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "ok",
           "detail"
         ],
@@ -3817,17 +3600,12 @@
           "PingSignOnPolicy": {
             "properties": {
               "id": {
-                "anyOf": [
-                  {
-                    "type": "string"
-                  },
-                  {
-                    "type": "integer"
-                  }
-                ],
-                "title": "Id"
+                "default": "",
+                "title": "Id",
+                "type": "string"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -3898,8 +3676,6 @@
               }
             },
             "required": [
-              "id",
-              "title",
               "policy_id",
               "name",
               "is_default"
@@ -3911,17 +3687,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -3987,8 +3758,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "policies"
         ],
         "title": "SignOnPolicyList",
@@ -4031,17 +3800,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -4112,8 +3876,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "policy_id",
           "name",
           "is_default"
@@ -4152,17 +3914,12 @@
           "PingIdentityProvider": {
             "properties": {
               "id": {
-                "anyOf": [
-                  {
-                    "type": "string"
-                  },
-                  {
-                    "type": "integer"
-                  }
-                ],
-                "title": "Id"
+                "default": "",
+                "title": "Id",
+                "type": "string"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -4237,8 +3994,6 @@
               }
             },
             "required": [
-              "id",
-              "title",
               "idp_id",
               "name",
               "provider_type",
@@ -4251,17 +4006,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -4327,8 +4077,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "identity_providers"
         ],
         "title": "IdentityProviderList",
@@ -4371,17 +4119,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -4456,8 +4199,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "idp_id",
           "name",
           "provider_type",
@@ -4521,17 +4262,12 @@
           "ActivityEvent": {
             "properties": {
               "id": {
-                "anyOf": [
-                  {
-                    "type": "string"
-                  },
-                  {
-                    "type": "integer"
-                  }
-                ],
-                "title": "Id"
+                "default": "",
+                "title": "Id",
+                "type": "string"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -4614,8 +4350,6 @@
               }
             },
             "required": [
-              "id",
-              "title",
               "activity_id",
               "actor",
               "action",
@@ -4630,17 +4364,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -4710,8 +4439,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "activities",
           "next_cursor"
         ],
@@ -4747,17 +4474,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -4840,8 +4562,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "environment_id",
           "total_users",
           "disabled_users",
@@ -4863,7 +4583,7 @@
   "signals": [],
   "schedules": [],
   "required_scopes": [],
-  "icon_size_bytes": 592,
+  "icon_size_bytes": 6820,
   "lifecycle": {
     "health_check": {
       "interval_sec": 60
@@ -4882,22 +4602,15 @@
   ],
   "panels": [
     {
-      "panel_id": "secrets",
-      "slot": "right",
-      "title": "Secrets",
-      "tree": {},
-      "icon": "KeyRound",
-      "refresh": "manual",
-      "center_overlay": false
-    },
-    {
       "panel_id": "ping_sidebar",
       "slot": "left",
       "title": "Ping Identity",
       "tree": {},
       "icon": "",
       "refresh": "manual",
-      "center_overlay": false
+      "center_overlay": false,
+      "stale_while_revalidate": true,
+      "cache_ttl": 60
     },
     {
       "panel_id": "ping_connect_help",
@@ -4906,7 +4619,9 @@
       "tree": {},
       "icon": "",
       "refresh": "manual",
-      "center_overlay": true
+      "center_overlay": true,
+      "stale_while_revalidate": true,
+      "cache_ttl": 60
     },
     {
       "panel_id": "ping_users",
@@ -4915,7 +4630,9 @@
       "tree": {},
       "icon": "",
       "refresh": "manual",
-      "center_overlay": true
+      "center_overlay": true,
+      "stale_while_revalidate": true,
+      "cache_ttl": 60
     },
     {
       "panel_id": "ping_groups",
@@ -4924,7 +4641,9 @@
       "tree": {},
       "icon": "",
       "refresh": "manual",
-      "center_overlay": true
+      "center_overlay": true,
+      "stale_while_revalidate": true,
+      "cache_ttl": 60
     },
     {
       "panel_id": "ping_populations",
@@ -4933,7 +4652,9 @@
       "tree": {},
       "icon": "",
       "refresh": "manual",
-      "center_overlay": true
+      "center_overlay": true,
+      "stale_while_revalidate": true,
+      "cache_ttl": 60
     },
     {
       "panel_id": "ping_applications",
@@ -4942,7 +4663,9 @@
       "tree": {},
       "icon": "",
       "refresh": "manual",
-      "center_overlay": true
+      "center_overlay": true,
+      "stale_while_revalidate": true,
+      "cache_ttl": 60
     },
     {
       "panel_id": "ping_policies",
@@ -4951,7 +4674,9 @@
       "tree": {},
       "icon": "",
       "refresh": "manual",
-      "center_overlay": true
+      "center_overlay": true,
+      "stale_while_revalidate": true,
+      "cache_ttl": 60
     },
     {
       "panel_id": "ping_idps",
@@ -4960,7 +4685,9 @@
       "tree": {},
       "icon": "",
       "refresh": "manual",
-      "center_overlay": true
+      "center_overlay": true,
+      "stale_while_revalidate": true,
+      "cache_ttl": 60
     },
     {
       "panel_id": "ping_activity",
@@ -4969,7 +4696,9 @@
       "tree": {},
       "icon": "",
       "refresh": "manual",
-      "center_overlay": true
+      "center_overlay": true,
+      "stale_while_revalidate": true,
+      "cache_ttl": 60
     },
     {
       "panel_id": "ping_settings",
@@ -4978,7 +4707,9 @@
       "tree": {},
       "icon": "Settings",
       "refresh": "manual",
-      "center_overlay": true
+      "center_overlay": true,
+      "stale_while_revalidate": true,
+      "cache_ttl": 60
     }
   ],
   "pricing": {
